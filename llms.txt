@@ -1,0 +1,19 @@
+# property-metrics-cutover
+
+> Async-style Rust service example for property metrics and account usage during a statsd/datadog migration.
+
+## What this repository proves
+
+User outcome: A compact property workflow that puts business metrics and account spend on one chart.
+Use case: property-observability
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `metrics.report`
+
+Infrai capabilities used: metrics.report, account.usage.timeseries
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
